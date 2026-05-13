@@ -1,0 +1,42 @@
+floor={
+1:{"package":"empty"},
+2:{"package":"empty"},
+3:{"package":"empty"}
+}
+
+battery=100
+
+def delivery():
+  global battery
+  floor_no =int(input("ENTER FLOOR NO.: "))
+  if floor_no in floor:
+      if floor[floor_no]["package"]=="empty":
+         package_name=input("enter package na>
+         floor[floor_no]["package"]=[package_>
+         battery-=10
+         print("package delivered")
+      else:
+         print(f"choosen floor {floor_no} pac>
+
+  else:
+    print("not available")
+
+def view():
+  print(f"battery: {battery}%")
+  for floor_no, data in floor.items():
+    print(f"floor {floor_no}: {data['package'>
+while True:
+  print("---package delivery---")
+  print("1.view ,2.add ,3.exit \n")
+  choice=input("select: ")
+  if choice == "1":
+    view()
+  elif choice=="2":
+    delivery()
+
+  elif choice=="3":
+    break
+
+  else:
+    print("invalid")
+
